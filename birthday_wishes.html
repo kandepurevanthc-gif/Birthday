@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday!</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Happy Birthday Rahul!</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -27,43 +27,30 @@
     overflow-x: hidden;
   }
 
-  /* Stars */
   .stars {
-    position: fixed;
-    top: 0; left: 0;
+    position: fixed; top: 0; left: 0;
     width: 100%; height: 100%;
-    pointer-events: none;
-    z-index: 0;
+    pointer-events: none; z-index: 0;
   }
   .star {
-    position: absolute;
-    background: #fff;
-    border-radius: 50%;
-    animation: twinkle var(--dur) ease-in-out infinite;
-    opacity: 0;
+    position: absolute; background: #fff; border-radius: 50%;
+    animation: twinkle var(--dur) ease-in-out infinite; opacity: 0;
   }
   @keyframes twinkle {
     0%, 100% { opacity: 0; transform: scale(0.5); }
     50% { opacity: var(--op); transform: scale(1); }
   }
 
-  /* Floating particles */
   .particles {
-    position: fixed;
-    top: 0; left: 0;
+    position: fixed; top: 0; left: 0;
     width: 100%; height: 100%;
-    pointer-events: none;
-    z-index: 0;
-    overflow: hidden;
+    pointer-events: none; z-index: 0; overflow: hidden;
   }
   .particle {
-    position: absolute;
-    bottom: -20px;
-    width: 6px; height: 6px;
+    position: absolute; bottom: -20px;
     border-radius: 50%;
     animation: float-up var(--dur2) ease-in infinite;
-    animation-delay: var(--delay);
-    opacity: 0;
+    animation-delay: var(--delay); opacity: 0;
   }
   @keyframes float-up {
     0% { opacity: 0; transform: translateY(0) rotate(0deg); }
@@ -72,146 +59,141 @@
     100% { opacity: 0; transform: translateY(-100vh) rotate(720deg); }
   }
 
-  /* Main layout */
   .page {
-    position: relative;
-    z-index: 1;
-    max-width: 700px;
-    margin: 0 auto;
+    position: relative; z-index: 1;
+    max-width: 700px; margin: 0 auto;
     padding: 60px 24px 80px;
   }
 
-  /* Top ornament */
-  .ornament {
-    text-align: center;
-    margin-bottom: 32px;
-    animation: fadeDown 1s ease 0.2s both;
-  }
-  .ornament svg { width: 120px; opacity: 0.7; }
-
   /* Crown */
-  .crown-wrap {
-    text-align: center;
-    margin-bottom: 24px;
-    animation: fadeDown 1s ease 0.3s both;
-  }
+  .crown-wrap { text-align: center; margin-bottom: 24px; animation: fadeDown 1s ease 0.3s both; }
   .crown-wrap svg { width: 80px; }
 
-  /* Date badge */
   .date-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--dark3);
-    border: 1px solid rgba(212,168,67,0.3);
-    border-radius: 40px;
-    padding: 6px 20px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 28px;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--dark3); border: 1px solid rgba(212,168,67,0.3);
+    border-radius: 40px; padding: 6px 20px;
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 28px;
     animation: fadeDown 1s ease 0.4s both;
   }
 
-  /* Headline */
-  .headline {
-    text-align: center;
-    margin-bottom: 12px;
-    animation: fadeDown 1s ease 0.5s both;
-  }
+  .headline { text-align: center; margin-bottom: 12px; animation: fadeDown 1s ease 0.5s both; }
   .headline .label {
-    display: block;
-    font-size: 13px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 12px;
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
+    display: block; font-size: 13px; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 12px;
+    font-family: 'DM Sans', sans-serif; font-weight: 300;
   }
   .headline h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(52px, 12vw, 88px);
-    font-weight: 900;
-    line-height: 1;
+    font-size: clamp(52px, 12vw, 88px); font-weight: 900; line-height: 1;
     background: linear-gradient(135deg, #F5D78E 0%, #D4A843 40%, #A87B1F 70%, #F5D78E 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    letter-spacing: -2px;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text; letter-spacing: -2px;
   }
   .headline h2 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(28px, 7vw, 44px);
-    font-weight: 400;
-    color: var(--text);
-    margin-top: 8px;
-    letter-spacing: 1px;
+    font-size: clamp(28px, 7vw, 44px); font-weight: 400;
+    color: var(--text); margin-top: 8px; letter-spacing: 1px;
   }
 
-  /* Divider */
+  /* ---- BALLOONS WITH LETTERS ---- */
+  .balloons {
+    display: flex; justify-content: center;
+    gap: 16px; margin-bottom: 44px;
+    animation: fadeDown 1s ease 0.6s both;
+    flex-wrap: wrap;
+  }
+  .balloon-wrap {
+    display: flex; flex-direction: column;
+    align-items: center; gap: 0;
+  }
+  .balloon {
+    width: 52px; height: 64px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: relative;
+    display: flex; align-items: center; justify-content: center;
+    animation: sway 3s ease-in-out infinite;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px; font-weight: 900;
+    color: rgba(255,255,255,0.95);
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    flex-shrink: 0;
+  }
+  .balloon::after {
+    content: ''; position: absolute; bottom: -16px; left: 50%;
+    transform: translateX(-50%); width: 1.5px; height: 18px;
+    background: rgba(255,255,255,0.35);
+  }
+  /* Triangle knot at bottom of balloon */
+  .balloon::before {
+    content: ''; position: absolute; bottom: -6px; left: 50%;
+    transform: translateX(-50%);
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 7px solid inherit;
+    filter: brightness(0.75);
+  }
+  .b1 { background: #E84855; animation-delay: 0s; }
+  .b1::before { border-top-color: #c03040; }
+  .b2 { background: #D4A843; animation-delay: 0.4s; }
+  .b2::before { border-top-color: #a87b1f; }
+  .b3 { background: #3D9BC4; animation-delay: 0.8s; }
+  .b3::before { border-top-color: #2a7a9e; }
+  .b4 { background: #6B5CE7; animation-delay: 1.2s; }
+  .b4::before { border-top-color: #4e3fc7; }
+  .b5 { background: #2CB67D; animation-delay: 0.6s; }
+  .b5::before { border-top-color: #1d8a5e; }
+
+  @keyframes sway {
+    0%, 100% { transform: rotate(-7deg); }
+    50% { transform: rotate(7deg); }
+  }
+
   .divider {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin: 36px 0;
-    animation: fadeIn 1s ease 0.7s both;
+    display: flex; align-items: center; gap: 16px;
+    margin: 36px 0; animation: fadeIn 1s ease 0.7s both;
   }
-  .divider-line {
-    flex: 1;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(212,168,67,0.4), transparent);
-  }
-  .divider-gem {
-    width: 8px; height: 8px;
-    background: var(--gold);
-    transform: rotate(45deg);
-  }
+  .divider-line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(212,168,67,0.4), transparent); }
+  .divider-gem { width: 8px; height: 8px; background: var(--gold); transform: rotate(45deg); }
 
-  /* Verse card */
+  /* ---- CARDS ---- */
   .verse-card {
     background: linear-gradient(135deg, var(--dark2) 0%, var(--dark3) 100%);
-    border: 1px solid rgba(212,168,67,0.2);
-    border-radius: 20px;
-    padding: 36px 40px;
-    margin-bottom: 28px;
-    position: relative;
-    overflow: hidden;
+    border: 1px solid rgba(212,168,67,0.2); border-radius: 20px;
+    padding: 36px 40px; margin-bottom: 20px; position: relative; overflow: hidden;
     animation: fadeUp 1s ease 0.8s both;
   }
   .verse-card::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
     background: linear-gradient(90deg, transparent, var(--gold), transparent);
   }
   .verse-card .big-quote {
-    font-family: 'Playfair Display', serif;
-    font-size: 80px;
-    color: rgba(212,168,67,0.15);
-    line-height: 0.6;
-    margin-bottom: 16px;
-    display: block;
+    font-family: 'Playfair Display', serif; font-size: 80px;
+    color: rgba(212,168,67,0.15); line-height: 0.6;
+    margin-bottom: 16px; display: block;
   }
   .verse-card p {
-    font-size: 17px;
-    line-height: 1.85;
-    color: var(--text);
-    font-weight: 300;
+    font-size: 16.5px; line-height: 1.9;
+    color: var(--text); font-weight: 300;
   }
-  .verse-card p strong {
-    color: var(--gold-light);
-    font-weight: 500;
+  .verse-card p strong { color: var(--gold-light); font-weight: 500; }
+  .verse-card p em {
+    color: #c9b8e8; font-style: italic;
+    font-family: 'Playfair Display', serif;
   }
 
-  /* Wish cards grid */
+  /* Since 2022 tag */
+  .since-tag {
+    display: inline-block; background: rgba(212,168,67,0.1);
+    border: 1px solid rgba(212,168,67,0.3); border-radius: 30px;
+    padding: 4px 16px; font-size: 12px; letter-spacing: 2px;
+    color: var(--gold); text-transform: uppercase; margin-bottom: 14px;
+  }
+
   .wishes-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    margin-bottom: 28px;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 16px; margin-bottom: 20px;
     animation: fadeUp 1s ease 1s both;
   }
   @media (max-width: 480px) {
@@ -219,150 +201,96 @@
     .verse-card { padding: 28px 24px; }
   }
   .wish-card {
-    background: var(--dark2);
-    border: 1px solid rgba(212,168,67,0.15);
-    border-radius: 16px;
-    padding: 24px 22px;
+    background: var(--dark2); border: 1px solid rgba(212,168,67,0.15);
+    border-radius: 16px; padding: 24px 22px;
     transition: border-color 0.3s, transform 0.3s;
-    cursor: default;
   }
-  .wish-card:hover {
-    border-color: rgba(212,168,67,0.5);
-    transform: translateY(-3px);
-  }
-  .wish-card .icon {
-    font-size: 28px;
-    margin-bottom: 12px;
-    display: block;
-  }
+  .wish-card:hover { border-color: rgba(212,168,67,0.5); transform: translateY(-3px); }
+  .wish-card .icon { font-size: 28px; margin-bottom: 12px; display: block; }
   .wish-card h3 {
+    font-family: 'Playfair Display', serif; font-size: 17px;
+    font-weight: 700; color: var(--gold-light); margin-bottom: 8px;
+  }
+  .wish-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+
+  /* Moon quote card — special */
+  .moon-card {
+    background: linear-gradient(135deg, #0d0d1f 0%, #14142a 100%);
+    border: 1px solid rgba(150, 130, 210, 0.3); border-radius: 20px;
+    padding: 40px 44px; margin-bottom: 20px; text-align: center;
+    position: relative; overflow: hidden;
+    animation: fadeUp 1s ease 1.05s both;
+  }
+  .moon-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, #8877cc, transparent);
+  }
+  .moon-card .moon-icon { font-size: 40px; margin-bottom: 20px; display: block; }
+  .moon-card p {
     font-family: 'Playfair Display', serif;
-    font-size: 17px;
-    font-weight: 700;
-    color: var(--gold-light);
-    margin-bottom: 8px;
+    font-size: 17px; line-height: 2; color: #d8cff0;
+    font-style: italic; font-weight: 400;
   }
-  .wish-card p {
-    font-size: 13.5px;
-    line-height: 1.7;
-    color: var(--muted);
+  .moon-card p strong { color: #c9b8e8; font-weight: 700; font-style: normal; }
+  .moon-card .moon-sign {
+    display: block; margin-top: 20px;
+    font-size: 13px; color: #8877cc; letter-spacing: 2px;
+    text-transform: uppercase; font-family: 'DM Sans', sans-serif;
+    font-style: normal;
   }
+
+  /* Personal reminder card */
+  .reminder-card {
+    background: linear-gradient(135deg, #0f1a10 0%, #162318 100%);
+    border: 1px solid rgba(44,182,125,0.3); border-radius: 20px;
+    padding: 36px 40px; margin-bottom: 20px; position: relative; overflow: hidden;
+    animation: fadeUp 1s ease 1.1s both;
+  }
+  .reminder-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, #2CB67D, transparent);
+  }
+  .reminder-card .reminder-title {
+    font-family: 'Playfair Display', serif; font-size: 20px;
+    font-weight: 700; color: #5de8a8; margin-bottom: 16px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .reminder-card p {
+    font-size: 16px; line-height: 1.9; color: #b0ddc4; font-weight: 300;
+  }
+  .reminder-card p strong { color: #5de8a8; font-weight: 600; }
 
   /* Final message */
   .final-msg {
     background: linear-gradient(135deg, rgba(212,168,67,0.08), rgba(212,168,67,0.03));
-    border: 1px solid rgba(212,168,67,0.25);
-    border-radius: 20px;
-    padding: 36px 40px;
-    text-align: center;
-    animation: fadeUp 1s ease 1.2s both;
-    position: relative;
-    overflow: hidden;
+    border: 1px solid rgba(212,168,67,0.25); border-radius: 20px;
+    padding: 36px 40px; text-align: center;
+    animation: fadeUp 1s ease 1.2s both; position: relative; overflow: hidden;
   }
   .final-msg::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    height: 2px;
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
     background: linear-gradient(90deg, transparent, var(--gold), transparent);
   }
   .final-msg .signature {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(32px, 7vw, 50px);
-    font-weight: 900;
+    font-size: clamp(32px, 7vw, 50px); font-weight: 900;
     background: linear-gradient(135deg, #F5D78E, #D4A843);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    line-height: 1.2;
-    margin-bottom: 16px;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text; line-height: 1.2; margin-bottom: 16px;
   }
-  .final-msg .sub {
-    font-size: 15px;
-    color: var(--muted);
-    line-height: 1.7;
-    font-weight: 300;
-  }
-  .final-msg .sub span {
-    color: var(--gold-light);
-    font-weight: 400;
-  }
+  .final-msg .sub { font-size: 15px; color: var(--muted); line-height: 1.8; font-weight: 300; }
+  .final-msg .sub span { color: var(--gold-light); font-weight: 400; }
 
-  /* From section */
-  .from-section {
-    text-align: center;
-    margin-top: 48px;
-    animation: fadeUp 1s ease 1.4s both;
-  }
-  .from-section p {
-    font-size: 13px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 6px;
-  }
-  .from-section .from-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 24px;
-    color: var(--gold);
-    font-style: italic;
-  }
+  .from-section { text-align: center; margin-top: 48px; animation: fadeUp 1s ease 1.4s both; }
+  .from-section p { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .from-section .from-name { font-family: 'Playfair Display', serif; font-size: 24px; color: var(--gold); font-style: italic; }
 
-  /* Balloons */
-  .balloons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 40px;
-    animation: fadeDown 1s ease 0.6s both;
-  }
-  .balloon {
-    width: 36px; height: 44px;
-    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
-    position: relative;
-    animation: sway 3s ease-in-out infinite;
-  }
-  .balloon::after {
-    content: '';
-    position: absolute;
-    bottom: -12px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 1px;
-    height: 14px;
-    background: rgba(255,255,255,0.3);
-  }
-  .balloon:nth-child(1) { background: #E84855; animation-delay: 0s; }
-  .balloon:nth-child(2) { background: #D4A843; animation-delay: 0.4s; }
-  .balloon:nth-child(3) { background: #3D9BC4; animation-delay: 0.8s; }
-  .balloon:nth-child(4) { background: #6B5CE7; animation-delay: 1.2s; }
-  .balloon:nth-child(5) { background: #2CB67D; animation-delay: 0.6s; }
-  @keyframes sway {
-    0%, 100% { transform: rotate(-6deg); }
-    50% { transform: rotate(6deg); }
-  }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
-  /* Animations */
-  @keyframes fadeDown {
-    from { opacity: 0; transform: translateY(-20px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-  }
-
-  /* Confetti burst on load */
   .confetti-piece {
-    position: fixed;
-    top: -10px;
-    width: 8px; height: 8px;
-    pointer-events: none;
-    z-index: 999;
+    position: fixed; top: -10px; pointer-events: none; z-index: 999;
     animation: confetti-fall var(--cf-dur) ease-in var(--cf-delay) forwards;
     border-radius: var(--cf-r);
   }
@@ -371,7 +299,6 @@
     80% { opacity: 1; }
     100% { transform: translateY(100vh) rotate(720deg) translateX(var(--cf-x)); opacity: 0; }
   }
-
   .center { text-align: center; }
 </style>
 </head>
@@ -382,7 +309,6 @@
 
 <div class="page">
 
-  <!-- Crown -->
   <div class="crown-wrap">
     <svg viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg">
       <polygon points="10,50 20,15 35,35 50,5 65,35 80,15 90,50" fill="#D4A843" opacity="0.9"/>
@@ -393,20 +319,31 @@
     </svg>
   </div>
 
-  <div class="center"><span class="date-badge">✦ A Special Day ✦</span></div>
+  <div class="center"><span class="date-badge">✦ April 11 · Born in 2003 ✦</span></div>
 
   <div class="headline center">
     <span class="label">Wishing You A</span>
     <h1>Happy<br>Birthday</h1>
-    <h2>Champion 🎉</h2>
+    <h2>Here's to you, Rahul 🎉</h2>
   </div>
 
+  <!-- BALLOONS WITH R-A-H-U-L -->
   <div class="balloons">
-    <div class="balloon"></div>
-    <div class="balloon"></div>
-    <div class="balloon"></div>
-    <div class="balloon"></div>
-    <div class="balloon"></div>
+    <div class="balloon-wrap">
+      <div class="balloon b1">R</div>
+    </div>
+    <div class="balloon-wrap">
+      <div class="balloon b2">A</div>
+    </div>
+    <div class="balloon-wrap">
+      <div class="balloon b3">H</div>
+    </div>
+    <div class="balloon-wrap">
+      <div class="balloon b4">U</div>
+    </div>
+    <div class="balloon-wrap">
+      <div class="balloon b5">L</div>
+    </div>
   </div>
 
   <div class="divider">
@@ -419,11 +356,14 @@
   <div class="verse-card">
     <span class="big-quote">"</span>
     <p>
-      Today the universe paused to mark the day <strong>a legend was born.</strong>
-      You've walked through fire and come out shining — every challenge a stepping stone,
-      every scar a story of <strong>strength, grit, and grace.</strong>
-      This birthday isn't just a number — it's a testament to the incredible man you've become
-      and a thrilling preview of the <strong>extraordinary things still ahead.</strong>
+      There are people who show up in your life and somehow just <strong>fit.</strong>
+      No explanations needed, no effort required they just get it.
+      They get you on the good days, and even more on the days
+      you couldn't quite put into words what was wrong.
+      That's a rare thing, Rahul. <em>You are a rare thing.</em>
+      And today, on your birthday, I just want you to know 
+      having you around has made everything feel a little
+      <strong>warmer, louder, and more worth it.</strong>
     </p>
   </div>
 
@@ -431,107 +371,96 @@
   <div class="wishes-grid">
     <div class="wish-card">
       <span class="icon">🌟</span>
-      <h3>Unstoppable Success</h3>
-      <p>May every goal you set become a milestone you crush. The world hasn't seen your best yet.</p>
+      <h3>Big Things Ahead</h3>
+      <p>You've got something in you that most people spend their whole lives searching for. May this year be the one where it all clicks.</p>
     </div>
     <div class="wish-card">
       <span class="icon">🔥</span>
-      <h3>Burning Passion</h3>
-      <p>May the fire inside you never dim — may it blaze brighter with every year that passes.</p>
+      <h3>That Energy of Yours</h3>
+      <p>You walk into a room and the whole mood shifts not because you try, just because that's who you are. Never lose that.</p>
     </div>
     <div class="wish-card">
-      <span class="icon">🏆</span>
-      <h3>Victory In All Things</h3>
-      <p>In love, in ambition, in laughter — may you win at every game that truly matters.</p>
+      <span class="icon">😂</span>
+      <h3>The Laughs We Had</h3>
+      <p>Some of the best memories weren't planned at all. They just happened and you were right there in the middle of every one.</p>
+    </div>
+    <div class="wish-card">
+      <span class="icon">💛</span>
+      <h3>The People Who Love You</h3>
+      <p>You've got people who genuinely root for you not just on your birthday, but every single day. Don't ever forget that.</p>
     </div>
     <div class="wish-card">
       <span class="icon">🌍</span>
-      <h3>Adventures Await</h3>
-      <p>May you explore places wild and wonderful, collect memories richer than any treasure.</p>
+      <h3>Adventures Still Coming</h3>
+      <p>There are places you haven't been, things you haven't tried, and stories you haven't lived yet. The best is honestly still ahead.</p>
     </div>
     <div class="wish-card">
-      <span class="icon">💡</span>
-      <h3>Brilliant Clarity</h3>
-      <p>May your mind stay sharp, your ideas bold, and your vision sharper than ever before.</p>
+      <span class="icon">🤝</span>
+      <h3>Real Ones Stay</h3>
+      <p>Distance, time, life getting busy none of it changes the real ones. We're still here, and we always will be.</p>
     </div>
-    <div class="wish-card">
-      <span class="icon">❤️</span>
-      <h3>Love & Brotherhood</h3>
-      <p>Surrounded by people who lift you high — may your circle be tight, loyal and legendary.</p>
-    </div>
+  </div>
+
+  <!-- Personal reminder -->
+  <div class="reminder-card">
+    <div class="reminder-title">💚 A Note Just For You</div>
+    <p>
+      On your worst days, when nothing feels like it's going right
+      <strong>please don't put yourself down.</strong>
+      You have no idea how much you mean to the people around you,
+      how much your presence genuinely matters.
+      The world needs you at your fullest, not a smaller version of yourself
+      that doubt tried to shrink you into.
+      <strong>You are worth every good thing coming your way.</strong>
+      Always have been. Never forget that.
+    </p>
   </div>
 
   <!-- Final message -->
   <div class="final-msg">
     <div class="signature">Here's to You,<br>King. 👑</div>
     <p class="sub">
-      On this day, we raise a toast to your journey —<br>
-      <span>past victories celebrated, future conquests awaited.</span><br><br>
-      May this year be your most epic chapter yet.<br>
-      Happy Birthday, legend. <span>The world is yours.</span>
+      Today we're not just celebrating your birthday.<br>
+      <span>We're celebrating every version of you that got us here </span><br>
+      the stubborn one, the funny one, the one who showed up<br>
+      even when things were heavy.<br><br>
+      May this year give you everything you deserve.<br>
+      <span>And Rahul you deserve a lot.</span>
     </p>
   </div>
 
   <div class="from-section">
     <p>With love & celebration, from</p>
-    <div class="from-name">Your People 🥂</div>
+    <div class="from-name">Revanth 🥂</div>
   </div>
 
 </div>
 
 <script>
-// Generate stars
 const starsEl = document.getElementById('stars');
 for (let i = 0; i < 120; i++) {
   const s = document.createElement('div');
   s.className = 'star';
   const size = Math.random() * 2.5 + 0.5;
-  s.style.cssText = `
-    left: ${Math.random()*100}%;
-    top: ${Math.random()*100}%;
-    width: ${size}px;
-    height: ${size}px;
-    --dur: ${2 + Math.random()*4}s;
-    --op: ${0.3 + Math.random()*0.6};
-    animation-delay: ${Math.random()*6}s;
-  `;
+  s.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;width:${size}px;height:${size}px;--dur:${2+Math.random()*4}s;--op:${0.3+Math.random()*0.6};animation-delay:${Math.random()*6}s;`;
   starsEl.appendChild(s);
 }
 
-// Floating particles
 const particlesEl = document.getElementById('particles');
 const colors = ['#D4A843','#F5D78E','#E84855','#3D9BC4','#6B5CE7','#2CB67D'];
 for (let i = 0; i < 30; i++) {
   const p = document.createElement('div');
   p.className = 'particle';
-  p.style.cssText = `
-    left: ${Math.random()*100}%;
-    background: ${colors[Math.floor(Math.random()*colors.length)]};
-    width: ${Math.random()*5+3}px;
-    height: ${Math.random()*5+3}px;
-    --dur2: ${6 + Math.random()*10}s;
-    --delay: ${Math.random()*10}s;
-    border-radius: ${Math.random() > 0.5 ? '50%' : '2px'};
-  `;
+  p.style.cssText = `left:${Math.random()*100}%;background:${colors[Math.floor(Math.random()*colors.length)]};width:${Math.random()*5+3}px;height:${Math.random()*5+3}px;--dur2:${6+Math.random()*10}s;--delay:${Math.random()*10}s;border-radius:${Math.random()>0.5?'50%':'2px'};`;
   particlesEl.appendChild(p);
 }
 
-// Confetti on load
 const confettiColors = ['#D4A843','#E84855','#3D9BC4','#6B5CE7','#2CB67D','#F5D78E','#FF6B6B','#FFE66D'];
 for (let i = 0; i < 80; i++) {
   const c = document.createElement('div');
   c.className = 'confetti-piece';
   const isRect = Math.random() > 0.5;
-  c.style.cssText = `
-    left: ${Math.random()*100}vw;
-    background: ${confettiColors[Math.floor(Math.random()*confettiColors.length)]};
-    width: ${isRect ? Math.random()*6+4 : Math.random()*8+4}px;
-    height: ${isRect ? Math.random()*10+4 : Math.random()*8+4}px;
-    --cf-dur: ${1.5+Math.random()*2.5}s;
-    --cf-delay: ${Math.random()*1.5}s;
-    --cf-r: ${isRect ? '2px' : '50%'};
-    --cf-x: ${(Math.random()-0.5)*200}px;
-  `;
+  c.style.cssText = `left:${Math.random()*100}vw;background:${confettiColors[Math.floor(Math.random()*confettiColors.length)]};width:${isRect?Math.random()*6+4:Math.random()*8+4}px;height:${isRect?Math.random()*10+4:Math.random()*8+4}px;--cf-dur:${1.5+Math.random()*2.5}s;--cf-delay:${Math.random()*1.5}s;--cf-r:${isRect?'2px':'50%'};--cf-x:${(Math.random()-0.5)*200}px;`;
   document.body.appendChild(c);
 }
 </script>
